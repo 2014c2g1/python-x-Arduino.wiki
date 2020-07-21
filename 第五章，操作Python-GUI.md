@@ -1,4 +1,4 @@
-前幾章的內容之後再補充
+前幾章的內容之後再補充/n
 這章的內容為介紹GUI(Giaphiacl Usar Interface)圖形化使用者介面。
 Python 有很多GUI的套件包，本書中主要是介紹Tkinter這個GUI韌體，他也是所有版本Python預設的GUI函式庫。
 
